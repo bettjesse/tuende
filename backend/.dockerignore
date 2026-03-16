@@ -1,0 +1,16 @@
+# Ignore local env files
+.env
+.env.local
+
+# Ignore test files in production builds
+*_test.go
+
+# Ignore IDE files
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Ignore git
+.git
+.gitignore
